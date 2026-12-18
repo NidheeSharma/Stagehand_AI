@@ -1,10 +1,10 @@
-# 🤖 AI Agent Testing Framework
+# AI Agent Testing Framework
 
 An AI-powered test automation framework built using **Playwright, TypeScript, and Stagehand**. This framework combines traditional browser automation with AI-driven browser interactions to create flexible, maintainable, and intelligent automated tests.
 
 The goal is to explore how AI agents can complement traditional automation by understanding natural-language instructions and interacting with web applications dynamically.
 
-## 🚀 Project Overview
+## Project Overview
 
 This framework supports two approaches to web application testing:
 
@@ -13,7 +13,7 @@ This framework supports two approaches to web application testing:
 
 Both approaches can be maintained within the same automation framework.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -27,7 +27,7 @@ Both approaches can be maintained within the same automation framework.
 | Zod | Schema validation |
 | GitHub Actions | CI/CD workflow integration |
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Stagehand_AI/
@@ -62,7 +62,7 @@ Stagehand_AI/
 └── README.md
 ```
 
-## ✨ Key Features
+## Key Features
 
 ### 1. Traditional Playwright Automation
 - Browser automation using Playwright and TypeScript.
@@ -98,7 +98,7 @@ Stagehand_AI/
 - Execution results and failure details.
 - Screenshots, traces, and videos when configured.
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
 
@@ -137,7 +137,7 @@ Replace the placeholder with your own API key.
 
 **Security:** Never commit `.env` or expose API keys in GitHub.
 
-## ▶️ Test Execution
+## Test Execution
 
 ### Traditional Playwright Tests
 
@@ -175,7 +175,7 @@ npx tsx tests/Agent/first-agent.ts
 
 Use the actual agent script path available in your project.
 
-## 🧠 Traditional Automation vs AI Agent Automation
+## Traditional Automation vs AI Agent Automation
 
 | Area | Playwright | Stagehand AI Agent |
 |---|---|---|
@@ -188,7 +188,7 @@ Use the actual agent script path available in your project.
 
 **Note:** AI-driven interactions do not guarantee deterministic results. Important business validations should use explicit assertions and controlled test data.
 
-## 🎯 Application Under Test
+## Application Under Test
 
 The framework uses Automation Exercise as a sample application for exploring browser automation.
 
@@ -204,7 +204,7 @@ Potential testing areas:
 - Checkout workflows
 - Order placement
 
-## 🔐 Security Guidelines
+## Security Guidelines
 
 - Store API keys in environment variables.
 - Keep `.env` excluded from Git.
@@ -222,7 +222,7 @@ Potential testing areas:
 - CI/CD execution with GitHub Actions.
 - Enhanced reporting and test analytics.
 
-## 👩‍💻 Author
+## Author
 
 **Nidhee Sharma**
 
